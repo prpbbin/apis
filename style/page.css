@@ -1,0 +1,31 @@
+@font-face{font-family:House;src:url(type.woff2) format("woff2");font-display:block}
+@font-face{font-family:Dom;src:url(type-ru.woff2) format("woff2");font-display:block;unicode-range:U+0400-04FF,U+2116,U+AB,U+BB}
+*{box-sizing:border-box}
+html{background:#111 url(paper.png);color:#d0d0d0;-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:42rem;padding:14vh 1.4rem 22vh;font:1.06rem/1.85 House,Dom,"Courier New",Courier,monospace;overflow-wrap:break-word}
+:lang(ru) body,body:lang(ru){font-size:1rem}
+p,h1,li,td,th,pre,dt,dd,label,output{background:url(ink.png);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#c8c8c8}
+h1{font-size:1.25rem;font-weight:400;margin:0 0 3rem}
+p{margin:0 0 1.5rem}
+pre{font:inherit;white-space:pre-wrap;margin:0 0 1.5rem;overflow-wrap:anywhere}
+pre.wide{white-space:pre;overflow-x:auto;font-size:.8rem;line-height:1.6}
+a{color:inherit;text-decoration:none;border-bottom:1px dotted #777}
+a:focus-visible,input:focus-visible{outline:1px solid #bbb;outline-offset:4px}
+::selection{background:#c8c8c8;color:#111;-webkit-text-fill-color:#111}
+.logo{display:block;width:min(100%,640px);height:auto;margin:0 auto 9vh;mix-blend-mode:lighten}
+img.plate{display:block;width:100%;height:auto;margin:0 0 2.5rem}
+.small{font-size:.82rem}
+.right{text-align:right}
+.pair{display:flex;gap:8%;margin:0 0 2.5rem;max-width:23rem}.pair svg{width:46%}
+.comb{display:block;width:100%;height:auto;margin:0 0 2.5rem}
+.comb path{fill:none;stroke:#6b6b6b;stroke-width:1}
+.comb text{fill:#c8c8c8;font:15px House,"Courier New",monospace;text-anchor:middle}
+table{border-collapse:collapse;width:100%;margin:0 0 1.5rem}td,th{font-weight:400;text-align:left;vertical-align:top;padding:.35rem .8rem .35rem 0;overflow-wrap:anywhere}
+input{width:100%;background:transparent;border:0;border-bottom:1px solid #777;border-radius:0;color:#d0d0d0;font:inherit;font-size:1.1rem;padding:.6rem 0}
+button{background:none;border:0;color:#999;font:inherit;padding:1rem 0;min-height:44px}
+output{display:block;margin-top:2rem}
+audio{width:100%;margin:0 0 1.5rem;filter:grayscale(1) invert(.9)}
+.layers{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 2.5rem}
+@media(max-width:600px){.layers{grid-template-columns:repeat(2,1fr)}}
+img.layer{display:block;width:100%;height:auto}
+img.both{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 2.5rem}
